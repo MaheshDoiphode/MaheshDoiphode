@@ -4,9 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Ubuntu&pause=1000&width=435&lines=Full+Stack+Developer;Java+%26+Spring+Boot+Expert;Microservices+Architect;DevOps+Enthusiast)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/maheshdoiphode)
-[![GitHub](https://img.shields.io/github/followers/MaheshDoiphode?label=follow&style=flat-square&logo=github&logoColor=white)](https://github.com/MaheshDoiphode)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-success?style=flat-square&logo=safari)](https://maheshdoiphode.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ofmahesh)
+[![GitHub](https://img.shields.io/github/followers/ofmahesh?label=follow&style=flat-square&logo=github&logoColor=white)](https://github.com/ofmahesh)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-success?style=flat-square&logo=safari)](https://ofmahesh.github.io/portfolio/)
 </div>
 
 <h3>When I code, I rely on</h3>
@@ -37,29 +37,29 @@
 ### 📊 GitHub Stats
 <div align="center">
   
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MaheshDoiphode&theme=tokyonight)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MaheshDoiphode&theme=tokyonight)
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MaheshDoiphode&theme=tokyonight)
-[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=MaheshDoiphode&theme=tokyonight)](https://github.com/MaheshDoiphode)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ofmahesh&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ofmahesh&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ofmahesh&theme=tokyonight)
+[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=ofmahesh&theme=tokyonight)](https://github.com/ofmahesh)
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MaheshDoiphode/MaheshDoiphode/blob/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MaheshDoiphode/MaheshDoiphode/blob/output/github-snake.svg" />
-  <img alt="github-snake" src="https://github.com/MaheshDoiphode/MaheshDoiphode/blob/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ofmahesh/ofmahesh/blob/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ofmahesh/ofmahesh/blob/output/github-snake.svg" />
+  <img alt="github-snake" src="https://github.com/ofmahesh/ofmahesh/blob/output/github-snake.svg" />
 </picture>
 
 <div align="center">
   
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/maheshdoiphode)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MaheshDoiphode)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=safari)](https://maheshdoiphode.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ofmahesh)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ofmahesh)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=safari)](https://ofmahesh.github.io/portfolio/)
 
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MaheshDoiphode&color=brightgreen&style=flat-square" alt="Profile Views">
+  <img src="https://komarev.com/ghpvc/?username=ofmahesh&color=brightgreen&style=flat-square" alt="Profile Views">
   <br>
   Made with ❤️ by Mahesh
 </div>
